@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a19">
+  <meta name="description" content="Entrez dans l'univers de l'IATF et rejoignez-nous pour le Social Break, le 23 décembre 2026.">
+  <title>Social Break 2026 — Université IATF</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="locked">
+  <canvas id="universe" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-content">
+      <div class="logo-frame">
+        <img src="logo-iatf.jpg" alt="Logo de l'IATF">
+      </div>
+
+      <p class="micro-label">
+        <span class="status-dot"></span>
+        INSTITUT AFRICAIN DES TECHNOLOGIES FUTURISTES
+      </p>
+
+      <h1 class="intro-title">LE FUTUR<br><span>SE CONSTRUIT ICI.</span></h1>
+
+      <p class="intro-copy">
+        Un univers où les idées deviennent des projets.<br>
+        Une communauté qui apprend, crée et avance.
+      </p>
+
+      <button class="enter-button" id="enterButton">
+        <span>ENTRER DANS L’UNIVERS IATF</span><b>↗</b>
+      </button>
+
+      <p class="intro-hint">
+        EXPÉRIENCE INTERACTIVE <span>·</span> MUSIQUE DANS LA SECTION SOIRÉE
+      </p>
+    </div>
+
+    <div class="intro-index">IATF <span>/</span> 2026</div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Accueil IATF">
+      <img src="logo-iatf.jpg" alt="IATF">
+      <span>UNIVERSITÉ<br><b>IATF</b></span>
+    </a>
+
+    <span class="topbar-caption">
+      <i></i> SCIENTIA. INNOVATIO. PROFECTUS.
+    </span>
+
+    <a class="nav-cta" href="#soiree">LA SOIRÉE <span>↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          UNE UNIVERSITÉ · MILLE POSSIBLES
+        </p>
+
+        <h2>Le numérique<br>prend <em>vie.</em></h2>
+
+        <p class="hero-description">
+          À l’IATF, on explore les technologies d’aujourd’hui et on apprend
+          à façonner celles de demain. Informatique, télécommunications,
+          intelligence artificielle, médias, finance : des savoirs qui se
+          vivent et se construisent.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button-primary" href="#formations">
+            EXPLORER L’UNIVERS <span>↓</span>
+          </a>
+          <span class="hero-note">
+            <span class="pulse-ring"></span> L’AVENIR EST EN COURS
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Illustration technologique abstraite">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="core">
+          <div class="core-lines"></div>
+          <span>IATF</span>
+          <small>FUTURE / IN PROGRESS</small>
+        </div>
+
+        <span class="orbit-tag tag-ai">AI<span>_LAB</span></span>
+        <span class="orbit-tag tag-code">&lt;/&gt;</span>
+        <span class="orbit-tag tag-net">NET<span>WORK</span></span>
+
+        <div class="art-coordinate">06°26' N<br>02°20' E</div>
+        <div class="art-cross">+</div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 — L’INSTITUT</span>
+        <span>FAIRE · APPRENDRE · IMAGINER</span>
+        <a href="#formations">DÉFILER <b>↓</b></a>
+      </div>
+    </section>
+
+    <section class="formations section-wrap" id="formations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            NOS DOMAINES DE FORMATION
+          </p>
+          <h2>Plusieurs voies.<br><em>Un monde à inventer.</em></h2>
+        </div>
+
+        <p class="section-intro">
+          Des filières différentes, une même envie : comprendre le monde
+          numérique et participer à son évolution.
+        </p>
+      </div>
+
+      <div class="program-grid">
+        <article class="program-card">
+          <span class="program-number">01</span>
+          <span class="program-icon">{ }</span>
+          <h3>Système informatique<br>et logiciel</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">02</span>
+          <span class="program-icon">⌁</span>
+          <h3>Réseau informatique<br>et télécommunications</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">03</span>
+          <span class="program-icon">◉</span>
+          <h3>Journalisme multimédia<br>et radiodiffusion</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">04</span>
+          <span class="program-icon">⛨</span>
+          <h3>Sécurité informatique<br>et applications</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">05</span>
+          <span class="program-icon">✳</span>
+          <h3>Intelligence artificielle<br>et applications</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">06</span>
+          <span class="program-icon">↗</span>
+          <h3>Entrepreneuriat et<br>gestion des projets</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">07</span>
+          <span class="program-icon">◈</span>
+          <h3>Banque, finance<br>et assurances</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+
+        <article class="program-card">
+          <span class="program-number">08</span>
+          <span class="program-icon">▤</span>
+          <h3>Finance, comptabilité<br>et audit</h3>
+          <span class="card-arrow">↗</span>
+        </article>
+      </div>
+
+      <div class="formation-footer">
+        <span>DES COMPÉTENCES POUR LE MONDE RÉEL.</span>
+        <span class="footer-line"></span>
+        <span>IATF · CALAVI OUÉDO</span>
+      </div>
+    </section>
+
+    <section class="party" id="soiree">
+      <div class="party-glow"></div>
+
+      <div class="party-top">
+        <span>02 — LE RENDEZ-VOUS</span>
+        <span class="party-live"><i></i> MODE FESTIF : ACTIVÉ</span>
+      </div>
+
+      <div class="party-main">
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          ON FERME LES ONGLETS, ON OUVRE LA PISTE
+        </p>
+
+        <h2>THE<br><span>SOCIAL BREAK</span></h2>
+        <p class="party-subtitle">
+          La communauté IATF se retrouve. Et ça va vibrer.
+        </p>
+
+        <div class="event-grid">
+          <div class="event-item">
+            <span class="event-icon">▦</span>
+            <small>DATE</small>
+            <strong>Mercredi 23 décembre 2026</strong>
+          </div>
+
+          <div class="event-item">
+            <span class="event-icon">◷</span>
+            <small>HEURE</small>
+            <strong>14 h — 22 h</strong>
+          </div>
+
+          <div class="event-item">
+            <span class="event-icon">⌖</span>
+            <small>LIEU</small>
+            <strong>IATF Calavi Ouédo</strong>
+          </div>
+        </div>
+
+        <div class="countdown" aria-label="Compte à rebours avant le Social Break">
+          <span class="count-unit"><b id="days">--</b><small>JOURS</small></span>
+          <i>:</i>
+          <span class="count-unit"><b id="hours">--</b><small>HEURES</small></span>
+          <i>:</i>
+          <span class="count-unit"><b id="minutes">--</b><small>MIN</small></span>
+          <i>:</i>
+          <span class="count-unit"><b id="seconds">--</b><small>SEC</small></span>
+        </div>
+
+        <a class="party-button" href="tel:+2290164621079">
+          JE VIENS POUR LE BON MOOD <span>↗</span>
+        </a>
+
+        <p class="contact-line">
+          INFOS &amp; RENSEIGNEMENTS
+          <a href="tel:+2290164621079">01 64 62 10 79</a>
+        </p>
+      </div>
+
+      <div class="party-media">
+        <div class="party-image">
+          <img src="affiche-social-break.jpg" alt="Affiche officielle du Social Break de l’IATF">
+        </div>
+      </div>
+
+      <div class="party-bottom">
+        <span>CODE LE JOUR. DANSE LE SOIR.</span>
+        <span>23·12·26 <b>✳</b> #SOCIALBREAKIATF</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="logo-iatf.jpg" alt="">
+    <span>INSTITUT AFRICAIN DES TECHNOLOGIES FUTURISTES</span>
+    <span>SCIENTIA. INNOVATIO. PROFECTUS.</span>
+  </footer>
+
+  <div class="confetti-layer" aria-hidden="true"></div>
+
+  <aside class="music-dock muted" id="musicDock" aria-label="Commande audio du Social Break">
+    <section class="music-panel" id="musicPanel" aria-label="Lecteur audio">
+      <button class="music-collapse" id="musicCollapse" type="button" aria-label="Replier le lecteur">−</button>
+      <span class="music-label">PILÉ (GOSPEL) · MAUVAIS DJO &amp; KANO CHOIR</span>
+      <p>Appuie sur ▶ pour lancer la musique. Tu peux replier ce lecteur pendant la visite.</p>
+      <div class="audio-frame" id="audioFrame"></div>
+    </section>
+
+    <button class="music-stop" id="musicToggle" type="button"
+      aria-pressed="false" aria-expanded="false" aria-label="Activer le son">
+      <span id="musicIcon">♫</span>
+    </button>
+  </aside>
+</body>
+</html>
